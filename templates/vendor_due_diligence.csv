@@ -1,0 +1,11 @@
+id,question,required_evidence,response,review_status,owner
+V01,What models and versions are used?,Model/version list,,,
+V02,What is the intended use and prohibited scope?,Usage documentation,,,
+V03,How are training and customer data handled?,Data provenance and retention terms,,,
+V04,What evaluation evidence supports reliability?,Benchmarks and failure analysis,,,
+V05,How are vulnerabilities and incidents reported?,Security response policy,,,
+V06,Can the customer audit or obtain evidence?,Contract and audit terms,,,
+V07,What happens when the model changes?,Change notification terms,,,
+V08,Where does processing occur?,Data flow and subprocessors,,,
+V09,How is access revoked and data removed?,Exit and deletion procedure,,,
+V10,Can human operators override or suspend the system?,Control and testing evidence,,,

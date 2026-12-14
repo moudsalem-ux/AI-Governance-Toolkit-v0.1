@@ -1,0 +1,17 @@
+id,rmf_function,control_objective,evidence,suggested_owner
+G01,Govern,Accountable owner and escalation route,Approved RACI and named decision maker,Governance lead
+G02,Govern,AI acceptable use and staff training,Policy sign-off and training record,HR / GRC
+G03,Map,System inventory and purpose boundaries,Inventory and scope record,Product owner
+G04,Map,Affected people and impact assessment,Impact assessment and stakeholder review,Risk lead
+G05,Map,Data provenance and lawful processing,Dataset register and privacy review,Data owner
+G06,Map,Supplier and model due diligence,Vendor evidence pack and contract review,Procurement
+G07,Measure,Task accuracy and subgroup evaluation,Versioned evaluation with thresholds,ML lead
+G08,Measure,Security and misuse testing,Threat model and test results,Security
+G09,Measure,Privacy and leakage testing,Data flow review and leakage tests,Privacy lead
+G10,Measure,Human override and failure recovery,Intervention drill and recovery evidence,Operations
+G11,Manage,Release approval and stop criteria,Signed decision and rollback plan,Accountable owner
+G12,Manage,Monitoring and drift review,Monitoring metrics and alert runbook,Operations
+G13,Manage,Incident reporting and escalation,Incident log and escalation exercise,Incident lead
+G14,Manage,Change management and reapproval,Version history and review trigger,Product owner
+G15,Govern,Independent challenge and residual risk acceptance,Review minutes and sign-off,Risk committee
+G16,Manage,Retirement and data disposal,Decommission and deletion record,Service owner
